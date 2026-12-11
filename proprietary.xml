@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote name="rs" fetch="https://partnergitlab.renesas.solutions/"/>
-  <project path="modules/imagination/ddk" name="x5h-fusion-poc/ddk-km" remote="rs" revision="6b3ee9bf8c48853a6cb2bba72703758ab84a41f9" /> <!-- 26.1_7036548_RTM2-android-17-main -->
+  <project path="modules/imagination/ddk" name="x5h-fusion-poc/ddk-km" remote="rs" revision="2d445715513847af9bc9b3d4443c19d110789be2" /> <!-- 26.2_RTM_7063288-android-17-main -->
   <project path="modules/renesas/disfwk_fe" name="x5h-fusion-poc/disfwk_fe" remote="rs" revision="ba11d167cf9cb97ff83340a29d4e80bd0922c579" /> <!-- disfwk_multiguest_4.31 -->
   <project path="modules/renesas/rcar-mfis" name="x5h-fusion-poc/rcar_mfis" remote="rs" revision="5d83bd8ee9c42c8c4903f8100aef9f646102c52a" /> <!-- disfwk_multiguest_4.31 -->
-  <project path="modules/renesas/rcar_gen5_rproc" name="x5h-fusion-poc/rcar_gen5_rproc" remote="rs" revision="b7cfbda865a645fd18629396fdecfef049a29a00" /> <!-- disfwk_multiguest_4.31 -->
-  <project path="modules/renesas/pcie6_rcar_gen5_host" name="x5h-fusion-poc/rcar_pcie6_host" remote="rs" revision="2c6f2415ebebc7b4fee54ee9da2208a71afcc189" /> <!-- sdk-4.36_6.18.26 -->
+  <project path="modules/renesas/rcar_gen5_rproc" name="x5h-fusion-poc/rcar_gen5_rproc" remote="rs" revision="5fe7cfd157b16c61dcf48c52e7e0611c75a38a5f" /> <!-- disfwk_multiguest_4.31 -->
+  <project path="modules/renesas/pcie6_rcar_gen5_host" name="x5h-fusion-poc/rcar_pcie6_host" remote="rs" revision="0063de9541f7cfa5801e6319e6fbfea286693442" /> <!-- sdk-4.36_6.18.26 -->
   <project path="modules/renesas/camfwk_fe" name="x5h-fusion-poc/camfwk_fe" remote="rs" revision="de3b9b2de70fbe6c9b6dcadc372c0f7b28876af6" /> <!-- sdk-4.31-multiguest -->
   <project path="modules/renesas/virtio-media" name="x5h-fusion-poc/virtio-media" remote="rs" revision="5d972a66f9c86cbd2d384b6fc9d76770fa10c396" /> <!-- android-17.0.0_r1-main -->
 </manifest>
