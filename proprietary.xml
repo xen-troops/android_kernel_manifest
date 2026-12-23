@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote name="rs" fetch="https://partnergitlab.renesas.solutions/"/>
-  <project path="modules/imagination/ddk" name="x5h-fusion-poc/ddk-km" remote="rs" revision="2d445715513847af9bc9b3d4443c19d110789be2" /> <!-- 26.2_RTM_7063288-android-17-main -->
+  <project path="modules/imagination/ddk" name="x5h-fusion-poc/ddk-km" remote="rs" revision="38cf7204b830459404fe3d00972dbbb02a289da0" /> <!-- 26.2_RTM_7063288-android-17-main -->
   <project path="modules/renesas/disfwk_fe" name="x5h-fusion-poc/disfwk_fe" remote="rs" revision="669ab491155298c8f74be0d8bb4201db1958eddd" /> <!-- disfwk_multiguest_4.31 -->
   <project path="modules/renesas/rcar-mfis" name="x5h-fusion-poc/rcar_mfis" remote="rs" revision="5d83bd8ee9c42c8c4903f8100aef9f646102c52a" /> <!-- disfwk_multiguest_4.31 -->
   <project path="modules/renesas/rcar_gen5_rproc" name="x5h-fusion-poc/rcar_gen5_rproc" remote="rs" revision="5fe7cfd157b16c61dcf48c52e7e0611c75a38a5f" /> <!-- disfwk_multiguest_4.31 -->
