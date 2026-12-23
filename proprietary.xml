@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote name="rs" fetch="https://partnergitlab.renesas.solutions/"/>
-  <project path="modules/imagination/ddk" name="x5h-fusion-poc/ddk-km" remote="rs" revision="2d445715513847af9bc9b3d4443c19d110789be2" /> <!-- 26.2_RTM_7063288-android-17-main -->
+  <project path="modules/imagination/ddk" name="x5h-fusion-poc/ddk-km" remote="rs" revision="38cf7204b830459404fe3d00972dbbb02a289da0" /> <!-- 26.2_RTM_7063288-android-17-main -->
 </manifest>
